@@ -37,3 +37,6 @@ public class average {
         
     }
 }
+
+//TC : O(n)
+//SC : O(1)
