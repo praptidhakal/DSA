@@ -1,6 +1,7 @@
 # DSA in Java
 
-My Data Structures and Algorithms practice
+My Data Structures and Algorithms preparation
+
 
 ## Topics
 
