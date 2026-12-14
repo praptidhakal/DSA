@@ -1,0 +1,10 @@
+#java
+*.class 
+
+#mac
+.DS_Store
+
+#vs code
+.vscode/
+
+
