@@ -16,3 +16,6 @@ public class multiplyby10 {
         }
     }
 }
+
+//TC : O(n)
+//SC : O(1)
