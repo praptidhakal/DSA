@@ -1,10 +1,5 @@
 #java
-*.class 
-
-#mac
-.DS_Store
+*.class
 
 #vs code
 .vscode/
-
-
