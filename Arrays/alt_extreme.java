@@ -16,7 +16,7 @@ public class alt_extreme {
             i++;
             j--;
          }
-         
+
          if(i==j) {
             result[k]=arr[i];
          }
@@ -25,7 +25,7 @@ public class alt_extreme {
     }  
 
     public static void main(String[] args) {
-        int arr[] ={1,2,3,4,5};
+        int arr[] ={1,2,3,4,5,6};
         int[] result = altExtreme(arr);
         System.out.println("Array after Alternate extreme elements: ");
         for(int i : result) {
@@ -34,3 +34,5 @@ public class alt_extreme {
     }
 }
 
+//TC: O(n)
+//SC: O(n)
