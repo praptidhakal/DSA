@@ -18,12 +18,13 @@ public class mode{
                 maxFreq = currFreq;
             }
         }
-
+        
         for(int key: freq.keySet()) {
             if(freq.get(key) == maxFreq) {
                 System.out.println("Mode -> "+key);
             }
         }
+        
     }
 
     public static void main(String[] args) {
@@ -31,3 +32,6 @@ public class mode{
         calcMode(arr);
     }
 }
+
+//TC: O(n)
+//SC: O(n)
